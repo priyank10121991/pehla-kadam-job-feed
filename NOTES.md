@@ -1,0 +1,9 @@
+- `normalize_city` treated city aliases and casing inconsistently; it now trims whitespace and normalizes case and aliases.
+- `min_years` selected the last number in an experience range; it now selects the minimum/first numeric value.
+- `dedupe` compared company, title and city case-sensitively; keys are now whitespace- and case-insensitive with normalized cities.
+- Fresher eligibility now correctly includes ranges beginning at 0 or 1 year, plus fresher and internship labels.
+- Added `search(jobs, city=None, role_contains=None, fresher_only=True)` with city/title filters and newest-first sorting.
+- Added a FastAPI `GET /jobs` endpoint and `/health` endpoint; `q` maps to `role_contains`.
+- Kept the supplied tests and 325 fictional job records unchanged.
+- Did not add a frontend or deploy a live service; this submission follows the backend track.
+- No existing functions or dataset fields were discarded.
